@@ -35,6 +35,7 @@ INSTALLED_APPS = [
     'main',
     "unfold",
     'django_ace',
+    'django_json_widget',
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
@@ -114,11 +115,3 @@ USE_TZ = True
 
 STATIC_URL = "static/"
 
-UNFOLD = {
-    "STYLES": [
-        lambda request: static("css/styles.css"),
-    ],
-    "SCRIPTS": [
-        lambda request: static("js/scripts.js"),
-    ],
-}

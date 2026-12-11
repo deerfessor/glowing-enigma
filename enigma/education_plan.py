@@ -231,7 +231,7 @@ class EducationPlan:
         self.degree = int(oop1.get('Квалификация'))
         self.program: str = '' if oop2 is None else oop2.get('Название')
         self.competence_keys, self.competence_codes = Competence.get_dicts('ПланыКомпетенции', plan)
-        self.subject_keys, self.subject_codes = Subject.get_dicts('ПланыСтроки', plan)
+        self.subject_keys, self.subject_codes = Subject.get_dicts('ПланыСтроки', plan) # нужно это <
         self.read_hours(plan)
         self.read_links(plan)
 

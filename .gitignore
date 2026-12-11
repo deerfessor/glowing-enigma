@@ -12,6 +12,7 @@
 *.xls
 *.xlsx
 *.zip
+!курсовая.docx
 
 # Bytecode
 *.pyc
